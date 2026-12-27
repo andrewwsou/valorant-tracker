@@ -8,7 +8,7 @@ Look up any VALORANT player to see their rank, recent competitive matches, and p
 
 ## Highlights
 
-- **Fast, readable UI.** A dark, responsive interface: a search box that accepts a pasted Riot ID, stat tiles with color and meters, a recent-form strip with the current streak, win and loss markers on every match, and a sortable leaderboard. A loading skeleton appears at once while a first-time profile syncs.
+- **Fast, readable UI.** A dark, responsive interface with a search box that accepts a pasted Riot ID, color-coded stat tiles, a recent-form strip showing the current streak, and a sortable leaderboard. A loading skeleton appears at once while a first-time profile syncs.
 - **One resilient API client.** Every call to the third-party VALORANT API goes through `src/lib/henrik.ts`. It caches results and failures, so repeat views make zero upstream calls under the API's limit of 30 requests per minute. Each call has timeouts, a deadline, and at most one jittered retry. A 429 or an empty budget starts a cooldown shared through Redis, and a circuit breaker opens after 5 failures in a row.
 - **Validated upstream data.** Every payload the app stores or renders is checked with zod. IDs are strict; any other bad field becomes null and is counted in a metric, so one odd value never discards a match.
 - **Players are their PUUID.** A player is identified by Riot's permanent ID, and Riot IDs match in any capitalization, so renames never split a player. Simultaneous views of one player share a Redis lock and make one upstream call between them.
