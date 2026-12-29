@@ -21,7 +21,7 @@ export type ServerDeps = {
 };
 
 const INSTRUCTIONS =
-  "Read-only VALORANT stats for players tracked by StatTrack. These tools only read StatTrack's database and never fetch new matches, so stats are as fresh as each player's last sync.";
+  "Read-only VALORANT stats for players tracked by VALORANT Tracker. These tools only read VALORANT Tracker's database and never fetch new matches, so stats are as fresh as each player's last sync.";
 
 /** Every tool only reads this app's own database. Clients can use these hints to auto-approve them. */
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
@@ -45,7 +45,7 @@ export function createStatTrackServer(deps: ServerDeps): McpServer {
   server.registerTool(
     "get_leaderboard",
     {
-      title: "StatTrack leaderboard",
+      title: "VALORANT Tracker leaderboard",
       description: "Top tracked players ranked by one stat over each player's last 10 stored matches.",
       inputSchema: leaderboardInput,
       annotations: READ_ONLY,
@@ -101,7 +101,7 @@ async function answer(deps: ServerDeps, work: (db: Prisma.TransactionClient) => 
     return { content: [{ type: "text", text }] } satisfies CallToolResult;
   } catch (error) {
     console.error("[mcp] tool call failed:", error);
-    return errorResult("The StatTrack database is unreachable or the query timed out. Try again shortly.");
+    return errorResult("The VALORANT Tracker database is unreachable or the query timed out. Try again shortly.");
   } finally {
     deps.activity.end();
   }

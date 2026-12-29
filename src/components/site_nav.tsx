@@ -23,7 +23,7 @@ export default function SiteNav() {
               <circle cx="12" cy="12" r="2.2" />
             </svg>
             <span>
-              VALORANT <span className="text-accent">StatTrack</span>
+              VALORANT <span className="text-accent">Tracker</span>
             </span>
           </Link>
           {LINKS.map(({ href, label }) => {

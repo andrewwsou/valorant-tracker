@@ -4,7 +4,7 @@
 #
 #   docker compose -f docker-compose.yml -f docker-compose.observability.yml up --build
 #
-# Grafana runs at http://localhost:3001 with the StatTrack dashboard preloaded.
+# Grafana runs at http://localhost:3001 with the VALORANT Tracker dashboard preloaded.
 
 services:
   lgtm:

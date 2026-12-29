@@ -60,12 +60,12 @@ export class CallBudget {
   /** Uses up one call, or returns why the call is refused. Refused calls don't count. */
   take(): string | null {
     if (this.total >= this.limits.callsPerSession) {
-      return `Call limit reached: this server answers at most ${this.limits.callsPerSession} tool calls per session. Stop calling StatTrack tools; the user can restart the server to reset the limit.`;
+      return `Call limit reached: this server answers at most ${this.limits.callsPerSession} tool calls per session. Stop calling VALORANT Tracker tools; the user can restart the server to reset the limit.`;
     }
     const now = this.now();
     this.recent = this.recent.filter((at) => now - at < WINDOW_MS);
     if (this.recent.length >= this.limits.callsPerMinute) {
-      return `Rate limit reached: at most ${this.limits.callsPerMinute} tool calls per minute. Wait a minute before calling StatTrack tools again.`;
+      return `Rate limit reached: at most ${this.limits.callsPerMinute} tool calls per minute. Wait a minute before calling VALORANT Tracker tools again.`;
     }
     this.recent.push(now);
     this.total++;

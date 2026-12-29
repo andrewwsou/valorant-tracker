@@ -55,7 +55,7 @@ const label = (p: { name: string; tag: string }) => `${p.name}#${p.tag}`;
 
 const notTracked = (id: string): ToolAnswer => ({
   ok: false,
-  message: `No tracked player named ${id}. A player is tracked once their profile has been opened on the StatTrack site.`,
+  message: `No tracked player named ${id}. A player is tracked once their profile has been opened on the VALORANT Tracker site.`,
 });
 
 /** Finds the player who has this Riot ID now, in any capitalization. */

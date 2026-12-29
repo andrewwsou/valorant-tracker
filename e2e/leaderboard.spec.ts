@@ -32,7 +32,7 @@ const sortLink = (page: Page, name: string) =>
 test("ranks players with enough matches by tracker score by default", async ({ page }) => {
   await page.goto("/leaderboard");
 
-  await expect(page).toHaveTitle("Leaderboard · VALORANT StatTrack");
+  await expect(page).toHaveTitle("Leaderboard · VALORANT Tracker");
   await expect(sortLink(page, "Tracker Score")).toHaveAttribute("aria-current", "page");
   // Newbie has only 3 matches, below the default minimum of 5.
   expect(await tableRows(page)).toEqual([

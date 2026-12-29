@@ -1,5 +1,5 @@
 /**
- * Starts the StatTrack MCP server over stdio.
+ * Starts the VALORANT Tracker MCP server over stdio.
  *
  * An MCP client (Claude Code, Claude Desktop, ...) launches this process when
  * it needs the tools and talks to it over stdin and stdout. The server never
@@ -91,7 +91,7 @@ async function main() {
   process.stdin.once("close", () => void shutdown("client disconnected"));
   process.once("SIGINT", () => void shutdown("SIGINT"));
   process.once("SIGTERM", () => void shutdown("SIGTERM"));
-  console.error("[mcp] StatTrack MCP server ready (read-only)");
+  console.error("[mcp] VALORANT Tracker MCP server ready (read-only)");
 }
 
 main().catch((error) => {

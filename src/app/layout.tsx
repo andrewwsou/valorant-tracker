@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "VALORANT StatTrack",
-    template: "%s · VALORANT StatTrack",
+    default: "VALORANT Tracker",
+    template: "%s · VALORANT Tracker",
   },
   description: "Look up any VALORANT player's rank, recent competitive matches, and performance stats.",
 };

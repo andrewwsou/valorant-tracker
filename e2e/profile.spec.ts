@@ -27,7 +27,7 @@ test("searching opens a profile with stats computed from the player's matches", 
   await searchFor(page, "Tester", "E2E");
 
   await expect(page).toHaveURL(/\/player\/Tester\/E2E$/);
-  await expect(page).toHaveTitle("Tester#E2E · VALORANT StatTrack");
+  await expect(page).toHaveTitle("Tester#E2E · VALORANT Tracker");
   await expect(page.getByText("Diamond 2")).toBeVisible();
   await expect(page.getByText("Peak - Ascendant 1")).toBeVisible();
 

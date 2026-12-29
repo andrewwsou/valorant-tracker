@@ -2,7 +2,7 @@
 apiVersion: 1
 providers:
   - name: stattrack
-    folder: VALORANT StatTrack
+    folder: VALORANT Tracker
     type: file
     disableDeletion: true
     options:

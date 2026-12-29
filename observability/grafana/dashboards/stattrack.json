@@ -1,6 +1,6 @@
 {
   "uid": "stattrack-overview",
-  "title": "VALORANT StatTrack",
+  "title": "VALORANT Tracker",
   "description": "Profile load time, caching, upstream API usage, and sync health. Data comes from OpenTelemetry.",
   "tags": [
     "stattrack",

@@ -332,7 +332,7 @@ describe("guards", () => {
     const res = await call("get_player_stats", { riotId: "Tester#E2E" });
 
     expect(res.isError).toBe(true);
-    expect(res.text).toBe("The StatTrack database is unreachable or the query timed out. Try again shortly.");
+    expect(res.text).toBe("The VALORANT Tracker database is unreachable or the query timed out. Try again shortly.");
     expect(consoleError).toHaveBeenCalled();
     // The idle clock restarts even when a call fails.
     expect(deps.activity.begin).toHaveBeenCalledOnce();
