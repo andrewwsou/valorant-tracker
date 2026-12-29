@@ -1,4 +1,4 @@
-# VALORANT StatTrack
+# VALORANT Tracker
 
 [![CI](https://github.com/andrewwsou/valorant-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrewwsou/valorant-tracker/actions/workflows/ci.yml)
 
@@ -189,4 +189,4 @@ TypeScript, Next.js 15 (App Router), React 19, Tailwind CSS 4, PostgreSQL 16, Pr
 
 ---
 
-VALORANT StatTrack is a fan project and isn't endorsed by Riot Games. VALORANT and Riot Games are trademarks of Riot Games, Inc. Player data comes from the unofficial [HenrikDev API](https://docs.henrikdev.xyz).
+VALORANT Tracker is a fan project and isn't endorsed by Riot Games. VALORANT and Riot Games are trademarks of Riot Games, Inc. Player data comes from the unofficial [HenrikDev API](https://docs.henrikdev.xyz).
